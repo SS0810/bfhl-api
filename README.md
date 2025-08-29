@@ -21,7 +21,7 @@ A REST API for processing an array of inputs and returning numbers, alphabets, s
 
 1. Clone the repo:
 ```bash
-git clone https://github.com/Pran4th/bfhl-api.git
+git clone https://github.com/SS0810/bfhl-api.git
 cd bfhl-api
 
 # Deploy the API to Vercel
@@ -31,3 +31,4 @@ vercel --prod
 curl -X POST https://bfhl-<your-project>.vercel.app/bfhl \
 -H "Content-Type: application/json" \
 -d '{"data": ["a","1","334","4","R","$"]}'
+
